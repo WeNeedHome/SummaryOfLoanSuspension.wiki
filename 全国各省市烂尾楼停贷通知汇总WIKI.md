@@ -49,9 +49,6 @@
   他们的作用就是为丑陋涂脂抹粉，为粪坑喷洒芳香剂！
 ```
 
-# 总数：【238+】
-<br/>
-
 [互帮互助留言讨论区](https://github.com/WeNeedHome/SummaryOfLoanSuspension/discussions)
 
 
